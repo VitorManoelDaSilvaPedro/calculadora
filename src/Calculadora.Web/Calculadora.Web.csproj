@@ -8,4 +8,8 @@
     <RootNamespace>Calculadora.Web</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="Erros\minimal.html" LogicalName="Calculadora.Web.Erros.minimal.html" />
+  </ItemGroup>
+
 </Project>
