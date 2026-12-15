@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Calculadora.Web/Calculadora.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Calculadora.Web.Tests/Calculadora.Web.Tests.csproj" />
+  </Folder>
+</Solution>

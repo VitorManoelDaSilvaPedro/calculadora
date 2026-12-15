@@ -1,34 +1,40 @@
 # Calculadora de Investimento para Programadores
 
-Aplicação **Laravel 13** (PHP 8.3+) que serve o front-end em **React + TypeScript** (Vite + Tailwind),
-integrado via `laravel-vite-plugin`.
+Aplicação **ASP.NET Core (.NET 10, C#)** que serve o front-end em **React + TypeScript** (Vite + Tailwind).
+O comportamento e o design da calculadora são os mesmos da versão anterior: toda a lógica de cálculo roda no navegador
+(`resources/js/lib/calculator.ts`) e o servidor C# entrega a página e os arquivos estáticos.
 
 ## Requisitos
-- PHP ^8.3 e Composer
+- .NET SDK 10
 - Node.js e npm
 
 ## Instalação
 ```bash
-composer install
-cp .env.example .env
-php artisan key:generate
 npm install
+dotnet restore
 ```
 
-A calculadora não usa banco de dados: o `.env.example` já vem com `SESSION_DRIVER=file`,
-`CACHE_STORE=file` e `QUEUE_CONNECTION=sync`, então não é preciso rodar `php artisan migrate`.
-Se trocar esses drivers para `database`, crie o banco e rode `php artisan migrate` antes de subir a aplicação.
+A calculadora não usa banco de dados nem variáveis de ambiente.
 
 ## Desenvolvimento
 ```bash
-php artisan serve   # backend em http://localhost:8000
-npm run dev         # Vite com HMR
+npm run dev                                   # Vite com HMR em http://localhost:8000
 ```
 
-## Build / testes
+Para rodar o servidor C# com o build do front:
 ```bash
-npm run build       # typecheck (tsc) + build para public/build
-php artisan test
+npm run build                                 # typecheck (tsc) + build para src/Calculadora.Web/wwwroot
+dotnet run --project src/Calculadora.Web      # http://localhost:8000
 ```
 
-O código React fica em `resources/js`, o CSS em `resources/css/app.css` e a view Blade em `resources/views/app.blade.php`.
+## Testes
+```bash
+dotnet test
+```
+
+## Estrutura
+- `index.html` — página (metatags de SEO) usada como entrada do Vite
+- `resources/js` e `resources/css` — código React e CSS
+- `public/` — arquivos estáticos (favicon, robots.txt) copiados para o build
+- `src/Calculadora.Web` — servidor ASP.NET Core
+- `tests/Calculadora.Web.Tests` — testes de integração (xUnit + `WebApplicationFactory`)
