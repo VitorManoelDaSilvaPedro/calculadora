@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Erros\minimal.html" LogicalName="Calculadora.Web.Erros.minimal.html" />
+    <EmbeddedResource Include="Erros\symfony.html" LogicalName="Calculadora.Web.Erros.symfony.html" />
   </ItemGroup>
 
 </Project>
