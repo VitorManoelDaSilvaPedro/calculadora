@@ -14,7 +14,11 @@ import {
   faGem,
   faChevronDown,
   faChevronUp,
-  faClock
+  faClock,
+  faCalendarDays,
+  faFileInvoiceDollar,
+  faCircleCheck,
+  faCircleXmark
 } from '@fortawesome/free-solid-svg-icons'
 
 library.add(
@@ -32,5 +36,9 @@ library.add(
   faGem,
   faChevronDown,
   faChevronUp,
-  faClock
+  faClock,
+  faCalendarDays,
+  faFileInvoiceDollar,
+  faCircleCheck,
+  faCircleXmark
 )
