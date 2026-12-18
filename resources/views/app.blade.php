@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
     <!-- SEO Meta Tags -->
-    <title>Calculadora de Investimento para Programadores | ONP - Planeje sua Previdência</title>
-    <meta name="description" content="Calculadora de investimento e previdência para programadores. Calcule quanto guardar em cada fase da carreira: júnior, pleno, sênior e tech lead. Simule juros compostos e planeje seu futuro financeiro." />
+    <title>{{ $title ?? 'Calculadora de Investimento para Programadores | ONP - Planeje sua Previdência' }}</title>
+    <meta name="description" content="{{ $description ?? 'Calculadora de investimento e previdência para programadores. Calcule quanto guardar em cada fase da carreira: júnior, pleno, sênior e tech lead. Simule juros compostos e planeje seu futuro financeiro.' }}" />
     <meta name="keywords" content="calculadora de investimento para programadores, salário de programadores, previdência para desenvolvedores, investimento para devs, calculadora júnior pleno sênior, juros compostos programadores, planejamento financeiro dev, quanto guardar programador, salário desenvolvedor, carreira programação" />
     <meta name="author" content="O Novo Programador" />
     <meta name="robots" content="index, follow" />
@@ -27,7 +27,7 @@
     <meta property="twitter:image" content="https://onp.nyc3.cdn.digitaloceanspaces.com/logo-preta" />
     
     <!-- Canonical -->
-    <link rel="canonical" href="https://calculadora.onovoprogramador.com" />
+    <link rel="canonical" href="{{ $canonical ?? 'https://calculadora.onovoprogramador.com' }}" />
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
